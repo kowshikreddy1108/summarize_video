@@ -1,0 +1,125 @@
+<!-- FROM 1 T0 29 IT IS USED FOR PDF TO TEXT SUMMARIZER....-->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Summarizer - File Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" >
+</head>
+<body>
+    <div class="container">
+        <h1>AI Summarizer - PDF / TXT</h1>
+        <form method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".pdf,.txt" required>
+            <button type="submit">Summarize File</button>
+        </form>
+
+        {% if error %}
+            <div class="error">{{ error }}</div>
+        {% endif %}
+
+        {% if summary %}
+            <div class="summary">
+                <h3>Summary:</h3>
+                <p>{{ summary }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html> -->
+
+<!-- FROM THE AUDIO TO SUMMARIZE TEXT....-(31 to 50)-->
+ <!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Audio Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>Upload Audio File</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="audio" required>
+        <br><br>
+        <button type="submit">Upload & Summarize</button>
+    </form>
+
+    {% if text %}
+        <h3>Extracted Text:</h3>
+        <p>{{ text }}</p>
+    {% endif %}
+
+    {% if summary %}
+        <h3>Summary:</h3>
+        <p>{{ summary }}</p>
+    {% endif %}
+
+</body>
+</html> -->
+
+
+<!-- ###  Summarize the text from YOUTUBE URL -->
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="page">
+        <div class="container">
+            <div class="header">
+                <h1>YouTube Audio Summarizer</h1>
+                <p class="subtitle">
+                    Paste a YouTube URL, extract the audio transcript, and generate a readable summary.
+                </p>
+            </div>
+
+            <form method="POST" class="summarizer-form">
+                <input 
+                    type="text" 
+                    name="youtube_url" 
+                    placeholder="Paste YouTube URL here..."
+                    class="url-input"
+                    required
+                >
+                <button type="submit" class="submit-btn">Summarize</button>
+            </form>
+
+            {% if error %}
+                <div class="alert error-box">
+                    {{ error }}
+                </div>
+            {% endif %}
+
+            {% if text %}
+                <div class="section-card">
+                    <div class="section-header">
+                        <h2>Transcription</h2>
+                    </div>
+                    <div class="content-box transcript-box">
+                        {{ text }}
+                    </div>
+                </div>
+            {% endif %}
+
+            {% if summary %}
+                <div class="section-card">
+                    <div class="section-header">
+                        <h2>Summary</h2>
+                    </div>
+                    <div class="content-box summary-box">
+                        {{ summary }}
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+</body>
+</html>

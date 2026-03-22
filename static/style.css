@@ -1,0 +1,292 @@
+ body { 
+    font-family: Arial, sans-serif; 
+    margin: 100px; 
+    background-color: #f4f4f9;
+ }
+.container { 
+    max-width: 600px; 
+    margin: auto; 
+    padding: 20px; 
+    background: white; 
+    border-radius: 10px; 
+    box-shadow: 0px 0px 10px rgb(219, 219, 219); 
+}
+h1 {
+     text-align: center; 
+     color: #333; 
+    }
+input[type=file] { 
+    display: block; 
+    margin: 20px 0;
+ }
+button { 
+    padding: 10px 20px; 
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+button:hover { 
+    background-color: #45a049;
+ }
+.summary { 
+    margin-top: 20px; 
+    padding: 10px;
+    color: rgb(255, 255, 255); 
+     background-color:rgb(0, 0, 0);
+     border-radius: 5px; 
+    }
+.error { 
+    color: red; 
+    margin-top: 10px; 
+} 
+
+
+/* FINAL PROJECT */
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY / PAGE
+========================= */
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.18), transparent 28%),
+        linear-gradient(135deg, #020617, #0f172a, #111827);
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 18px;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+    width: 100%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 34px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.header h1 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.subtitle {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #cbd5e1;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* =========================
+   FORM
+========================= */
+.summarizer-form {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 26px;
+}
+
+.url-input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px 18px;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    font-size: 1rem;
+    outline: none;
+    background: #f8fafc;
+    color: #0f172a;
+    transition: all 0.25s ease;
+}
+
+.url-input::placeholder {
+    color: #64748b;
+}
+
+.url-input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.18);
+}
+
+.submit-btn {
+    border: none;
+    outline: none;
+    padding: 16px 24px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 10px 24px rgba(59, 130, 246, 0.25);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.96;
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   ALERT
+========================= */
+.alert {
+    padding: 14px 16px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.error-box {
+    background: rgba(239, 68, 68, 0.14);
+    color: #fecaca;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section-card {
+    margin-top: 22px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.section-header {
+    padding: 18px 22px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.section-header h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+/* =========================
+   CONTENT BOX
+========================= */
+.content-box {
+    padding: 22px;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #e5e7eb;
+    background: rgba(2, 6, 23, 0.45);
+    max-height: 340px;
+    overflow-y: auto;
+
+    /* This is what fixes the ugly text flow */
+    white-space: pre-wrap;
+    word-break: normal;
+    overflow-wrap: break-word;
+    text-align: left;
+}
+
+/* transcript and summary slight visual difference */
+.transcript-box {
+    color: #dbeafe;
+}
+
+.summary-box {
+    color: #ecfccb;
+    font-weight: 500;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+.content-box::-webkit-scrollbar {
+    width: 10px;
+}
+
+.content-box::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 20px;
+}
+
+.content-box::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.35);
+    border-radius: 20px;
+}
+
+.content-box::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.55);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .container {
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .summarizer-form {
+        flex-direction: column;
+    }
+
+    .url-input,
+    .submit-btn {
+        width: 100%;
+    }
+
+    .content-box {
+        padding: 18px;
+        max-height: 280px;
+        font-size: 0.97rem;
+        line-height: 1.75;
+    }
+}
